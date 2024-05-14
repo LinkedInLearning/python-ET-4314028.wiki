@@ -12,14 +12,14 @@ If you're on a Mac, this is a recent problem that has occasionally occurred duri
 
 ```
 pip install --upgrade pip
-pip uninstall notebook
-pip install --upgrade notebook
+pip uninstall jupyterlab
+pip install --upgrade jupyterlab
 ```
 
 For both operating systems: If all else fails, you may also be able to work around this error by bypassing the `jupyter` terminal command entirely and running: 
 
 ```
-python -m notebook
+python -m jupyter lab
 ```
 
 If this does not work, you probably do not have Jupyter installed at all and should try installing with pip.
@@ -37,11 +37,11 @@ You are missing xcode developer tools on your mac. Run `xcode-select --install` 
 
 On both Windows and Macs, files are typically downloaded to your "Downloads" folder. If you navigate to the file, you should be able to right-click and select "Get Info" which should show you the full file path. 
 
-## When running jupyter notebook, I get an error like ".ipynb is not trusted"
+## When running Jupyter lab, I get an error like ".ipynb is not trusted"
 
 This can happen when the exercise files you downloaded are "untrusted" and aren't allowed to execute random Python code on your computer. If you choose to trust the exercise files (and please do!), run the command ```jupyter trust *.ipynb``` in the exercise files directory. 
 
-## When running jupyter notebook, I get an error like "command not found:py" 
+## When running Jupyter lab, I get an error like "command not found:py" 
 
 I have not personally seen this error, but one user had some success by upgrading pip to the latest version. If you experience this error, please let me know!
 
@@ -73,16 +73,16 @@ Type "yes" and hit enter to continue
 
 Close the terminal and re-open it. 
 
-You should have the ```conda``` command installed. Use ```conda install notebook``` to install Jupyter
+You should have the ```conda``` command installed. Use ```conda install jupyterlab``` to install Jupyter
 
-# Jupyter Notebooks just won't work! Or, I'm running into an issue installing Jupyter and I just don't want to!
+# Jupyter Lab just won't work! Or, I'm running into an issue installing Jupyter and I just don't want to!
 
 ## Open the .ipynb files with Visual Studio Code instead of installing Jupyter
 
-Good news: Visual Studio Code is free, works excellently on Windows and Macs, and it can run Jupyter notebook files! https://code.visualstudio.com/ 
+Good news: Visual Studio Code is free, works excellently on Windows and Macs, and it can run Jupyter files! https://code.visualstudio.com/ 
 There are some other fixes in this document, but if you're not picky about what the files look like and where they're run, opening them in Visual Studio is a great workaround!
 
-## Using Conda to install Jupyter notebooks
+## Using Conda to install Jupyter lab
 
-Do you have a problem that hasn't been answered here or on the web? Tired of trying this with pip? There is another method of installing packages, including Jupyter notebooks. See: https://www.linkedin.com/learning/introducing-jupyter/installing-jupyter
+Do you have a problem that hasn't been answered here or on the web? Tired of trying this with pip? There is another method of installing packages, including Jupyter lab. See: https://www.linkedin.com/learning/introducing-jupyter/installing-jupyter
 
